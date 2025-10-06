@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио | Имя Фамилия</title>
+    <!-- Подключаем стили -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Шапка страницы -->
+    <header class="site-header">
+        <div class="container">
+            <h1>Имя Фамилия</h1>
+            <p>Дизайнер / Разработчик</p>
+        </div>
+    </header>
+    
+    <!-- О себе -->
+    <section id="about-me" class="about-section">
+        <div class="container">
+            <h2>Обо мне</h2>
+            <img src="images/profile.jpg" alt="Фотография автора" width="200px" height="auto"/>
+            <p>Привет! Меня зовут Имя Фамилия. Я занимаюсь дизайном интерфейсов и разработкой сайтов вот уже N лет.</p>
+            <a href="#contact">Свяжитесь со мной</a>
+        </div>
+    </section>
+    
+    <!-- Портфолио работ -->
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <h2>Мои проекты</h2>
+            
+            <ul class="project-list">
+                <li>
+                    <figure>
+                        <img src="images/project1.png" alt="Проект №1" />
+                        <figcaption><strong>Название проекта #1</strong></br>Описание первого проекта</figcaption>
+                    </figure>
+                </li>
+                
+                <li>
+                    <figure>
+                        <img src="images/project2.png" alt="Проект №2" />
+                        <figcaption><strong>Название проекта #2</strong></br>Описание второго проекта</figcaption>
+                    </figure>
+                </li>
+                
+                <li>
+                    <figure>
+                        <img src="images/project3.png" alt="Проект №3" />
+                        <figcaption><strong>Название проекта #3</strong></br>Описание третьего проекта</figcaption>
+                    </figure>
+                </li>
+            </ul>
+        </div>
+    </section>
+    
+    <!-- Контакты -->
+    <footer id="contact" class="contact-section">
+        <div class="container">
+            <h2>Контактная информация</h2>
+            <address>
+                Email: yourmail@example.com<br/>
+                Телефон: +7 (XXX) XXX XX XX
+            </address>
+        </div>
+    </footer>
+</body>
+</html>
